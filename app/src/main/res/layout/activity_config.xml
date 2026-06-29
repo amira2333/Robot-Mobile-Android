@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITRE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Configuration des Postes"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="6dp"/>
+
+        <!-- LEGENDE CAP -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cap: 0=Est  90=Nord  180=Ouest  -90=Sud"
+            android:textSize="12sp"
+            android:textColor="#FFB74D"
+            android:gravity="center"
+            android:background="#1A1A1A"
+            android:padding="8dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- EN-TETE COLONNES -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text=""
+                android:textSize="13sp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="X (m)"
+                android:textColor="#4FC3F7" android:textStyle="bold"
+                android:gravity="center" android:textSize="13sp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Y (m)"
+                android:textColor="#4FC3F7" android:textStyle="bold"
+                android:gravity="center" android:textSize="13sp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Cap (deg)"
+                android:textColor="#4FC3F7" android:textStyle="bold"
+                android:gravity="center" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#333333" android:layout_marginBottom="16dp"/>
+
+        <!-- ═══════════════════════════════ POSTE 1 ═══════════════════════════════ -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Poste 1  (Bureau Bleu Gauche)"
+            android:textColor="#42A5F5" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text="Poste 1"
+                android:textColor="#AAAAAA" android:textSize="12sp"
+                android:layout_gravity="center_vertical"/>
+
+            <EditText android:id="@+id/et_p1_x"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:hint="X"
+                android:textSize="14sp"
+                android:padding="8dp"
+                android:background="#2A2A2A"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p1_y"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:hint="Y"
+                android:textSize="14sp"
+                android:padding="8dp"
+                android:background="#2A2A2A"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p1_cap"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:hint="Cap"
+                android:textSize="14sp"
+                android:padding="8dp"
+                android:background="#2A2A2A"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_p1_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#4CAF50" android:textSize="11sp"
+            android:fontFamily="monospace" android:paddingStart="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ═══════════════════════════════ POSTE 2 ═══════════════════════════════ -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Poste 2  (Bureau Bleu Centre)"
+            android:textColor="#42A5F5" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text="Poste 2"
+                android:textColor="#AAAAAA" android:textSize="12sp"
+                android:layout_gravity="center_vertical"/>
+
+            <EditText android:id="@+id/et_p2_x"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="X" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p2_y"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Y" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p2_cap"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Cap" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_p2_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#4CAF50" android:textSize="11sp"
+            android:fontFamily="monospace" android:paddingStart="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ═══════════════════════════════ POSTE 3 ═══════════════════════════════ -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Poste 3  (Bureau Bleu Droite)"
+            android:textColor="#42A5F5" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text="Poste 3"
+                android:textColor="#AAAAAA" android:textSize="12sp"
+                android:layout_gravity="center_vertical"/>
+
+            <EditText android:id="@+id/et_p3_x"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="X" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p3_y"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Y" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p3_cap"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Cap" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_p3_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#4CAF50" android:textSize="11sp"
+            android:fontFamily="monospace" android:paddingStart="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ═══════════════════════════════ POSTE 4 ═══════════════════════════════ -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Poste 4  (Box Noire)"
+            android:textColor="#78909C" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text="Poste 4"
+                android:textColor="#AAAAAA" android:textSize="12sp"
+                android:layout_gravity="center_vertical"/>
+
+            <EditText android:id="@+id/et_p4_x"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="X" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p4_y"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Y" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p4_cap"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Cap" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_p4_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#4CAF50" android:textSize="11sp"
+            android:fontFamily="monospace" android:paddingStart="4dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ═══════════════════════════════ POSTE 5 ═══════════════════════════════ -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Poste 5  (Meuble Droite)"
+            android:textColor="#78909C" android:textSize="14sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1.2" android:text="Poste 5"
+                android:textColor="#AAAAAA" android:textSize="12sp"
+                android:layout_gravity="center_vertical"/>
+
+            <EditText android:id="@+id/et_p5_x"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="X" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p5_y"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Y" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A" android:layout_marginEnd="4dp"/>
+
+            <EditText android:id="@+id/et_p5_cap"
+                android:layout_width="0dp" android:layout_height="48dp"
+                android:layout_weight="1"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="#FFFFFF" android:textColorHint="#888888"
+                android:hint="Cap" android:textSize="14sp" android:padding="8dp"
+                android:background="#2A2A2A"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_p5_preview"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#4CAF50" android:textSize="11sp"
+            android:fontFamily="monospace" android:paddingStart="4dp"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- SEPARATEUR -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#333333" android:layout_marginBottom="16dp"/>
+
+        <!-- BOUTONS -->
+        <Button android:id="@+id/btn_save_config"
+            android:layout_width="match_parent" android:layout_height="60dp"
+            android:text="SAUVEGARDER"
+            android:textSize="16sp" android:textStyle="bold"
+            android:backgroundTint="#1B5E20"
+            android:layout_marginBottom="12dp"/>
+
+        <Button android:id="@+id/btn_reset_config"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Restaurer valeurs par defaut"
+            android:textSize="14sp"
+            android:backgroundTint="#37474F"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

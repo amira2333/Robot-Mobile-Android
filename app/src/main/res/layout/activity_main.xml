@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mecanum Robot — Controle"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Connexion -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Connexion au Robot"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#90CAF9"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/et_ip"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="IP du Robot (ex: 192.168.0.109)"
+            android:text="192.168.0.109"
+            android:inputType="text"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:textSize="14sp"
+            android:background="#2A2A2A"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btn_connect"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Se Connecter"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deconnecte"
+            android:textSize="15sp"
+            android:textColor="#EF5350"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Navigation Rapide -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Navigation Rapide"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#90CAF9"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="8dp">
+            <Button android:id="@+id/btn_poste1"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Poste 1"
+                android:backgroundTint="#1976D2" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_poste2"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Poste 2"
+                android:backgroundTint="#1976D2" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_poste3"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Poste 3"
+                android:backgroundTint="#1976D2"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="20dp">
+            <Button android:id="@+id/btn_poste4"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Poste 4"
+                android:backgroundTint="#37474F" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_poste5"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Poste 5"
+                android:backgroundTint="#37474F" android:layout_marginEnd="4dp"/>
+            <Button android:id="@+id/btn_sortie"
+                android:layout_weight="1" android:layout_width="0dp"
+                android:layout_height="60dp" android:text="Sortie"
+                android:backgroundTint="#2E7D32"/>
+        </LinearLayout>
+
+        <!-- Separateur -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#333333" android:layout_marginBottom="20dp"/>
+
+        <!-- Goal Manuel -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Goal Manuel"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#90CAF9"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:layout_marginBottom="12dp">
+
+            <EditText
+                android:id="@+id/et_x"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:hint="X"
+                android:inputType="numberDecimal|numberSigned"
+                android:text="0.0"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="14sp"
+                android:padding="10dp"
+                android:background="#2A2A2A"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText
+                android:id="@+id/et_y"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:hint="Y"
+                android:inputType="numberDecimal|numberSigned"
+                android:text="0.0"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="14sp"
+                android:padding="10dp"
+                android:background="#2A2A2A"
+                android:layout_marginEnd="4dp"/>
+
+            <EditText
+                android:id="@+id/et_yaw"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:hint="Angle"
+                android:inputType="numberDecimal|numberSigned"
+                android:text="0"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:textSize="14sp"
+                android:padding="10dp"
+                android:background="#2A2A2A"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btn_send_goal"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:text="Envoyer Goal"
+                android:backgroundTint="#1565C0"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:text="Annuler"
+                android:backgroundTint="#B71C1C"/>
+
+        </LinearLayout>
+
+        <!-- Separateur -->
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="#333333" android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Bouton Configuration -->
+        <Button
+            android:id="@+id/btn_config"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Configuration des Postes"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#E65100"
+            android:layout_marginBottom="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
